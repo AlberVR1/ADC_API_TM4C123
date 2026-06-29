@@ -1,0 +1,6 @@
+"./main.obj"
+"./tm4c123gh6pm_startup_ccs.obj"
+"./src/adc.obj"
+"./src/pll.obj"
+"../tm4c123gh6pm.cmd"
+-llibc.a
